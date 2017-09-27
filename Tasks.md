@@ -10,7 +10,7 @@ Harry - Blue
 * Camera
 
 Yoni - Red
-* Target switching
-* Player movement
+* Target switching - between things that can be manipulated.
+* Player movement - left right jump magic
 * Splash screen - Title with font - Start button
 * Sound Assets - Lava noise, - gravel rumble, - Jump noise, - Congrats noise, UI Select, background music for the game, 
